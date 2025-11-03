@@ -1,0 +1,10 @@
+{
+    "fornecedores":  [
+        {
+            "id": 1,
+            "nome":"Sao Joao da Barra",
+            "cnpj":"37.167.021/0001-06",
+            "email":"sac@saojoaodabarra.com.br"
+        }
+    ]
+}
